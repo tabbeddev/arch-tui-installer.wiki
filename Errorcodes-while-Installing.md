@@ -8,5 +8,7 @@
 - Critical Error: Needed for `desktopinstall` and `installer`
 
 **0x03**: `/var/setup/desktopinstall` was not copied to `/target/usr/bin/desktopinstall`
-- Critical Error when in 2Step Installation Mode
-- Non Critical Eroor when in Full Installation Mode
+- Non Critical Error
+
+**0x03b**: `/var/setup/desktopinstall` was not copied to `/target/usr/bin/desktopinstall`
+- Critical Error
