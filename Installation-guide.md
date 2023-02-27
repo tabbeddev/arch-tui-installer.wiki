@@ -12,7 +12,7 @@ This can look different when installing on a BIOS system.
 
 ![grafik](https://user-images.githubusercontent.com/83753407/220966019-abd2f629-5b6c-4c98-89bf-c1409ca867ed.png)
 
-Then type `Setup` and press Return (also known as Enter)
+Then type `setup` and press Return (also known as Enter)
 
 ### Step 3
 
