@@ -90,23 +90,11 @@ Please enter and confirm your User Password and continue.
 
 ### Step 8
 
-![grafik](https://user-images.githubusercontent.com/83753407/220969564-2496e07b-ce1b-45d3-95be-02437de3b2e6.png)
-
-Now please choose your Graphic card and continue. This is required to install the right drivers for you.
-
-### Step 8.1
-
-![grafik](https://user-images.githubusercontent.com/83753407/220969785-1a1330ac-4ff4-449b-a6df-d0351852b430.png)
-
-Please choose your Processor and continue. This is required to install the right drivers for you.
-
-### Step 9
-
 ![grafik](https://user-images.githubusercontent.com/83753407/220969971-88699f3d-feee-4a43-9c4f-3398abfe5808.png)
 
 Now you can freely choose your AUR-Helper and continue. An AUR helper compiles and installs packages from the Arch User Repository.
 
-### Step 10
+### Step 9
 
 ![grafik](https://user-images.githubusercontent.com/83753407/220970457-26dd2662-311f-4fe1-bfe2-3820f8bf244b.png)
 
